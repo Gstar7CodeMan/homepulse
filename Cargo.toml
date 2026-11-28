@@ -2,7 +2,7 @@
 name = "homepulse"
 version = "0.1.0"
 edition = "2021"
-rust-version = "1.75"
+rust-version = "1.85"
 description = "Enterprise-grade, zero-key public API aggregation service (weather, news, FX, holidays, earthquakes) designed for home labs and personal dashboards."
 license = "MIT"
 readme = "README.md"
