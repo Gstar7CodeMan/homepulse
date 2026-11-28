@@ -1,0 +1,19 @@
+services:
+  homepulse:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: homepulse
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env.example
+    environment:
+      HOMEPULSE_LOG_FORMAT: json
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health/live"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
